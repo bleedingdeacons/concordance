@@ -15,7 +15,7 @@
         }
     ],
     "require": {
-        "php": ">=8.4",
+        "php": ">=8.6",
         "ext-mbstring": "*",
         "ext-json": "*",
         "ext-openssl": "*",
@@ -25,7 +25,7 @@
         "bleedingdeacons/wp-mocks": "^3.0",
         "pestphp/pest": "^5.2",
         "php-stubs/wp-cli-stubs": "^2.12",
-        "phpstan/phpstan": "^2.0",
+        "phpstan/phpstan": "^2.3",
         "phpunit/phpunit": "^13.0",
         "squizlabs/php_codesniffer": "^4.0",
         "szepeviktor/phpstan-wordpress": "^2.0"
