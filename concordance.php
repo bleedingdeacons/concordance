@@ -6,7 +6,7 @@
  * Version: 2.1.0
  * Build date: 2026/05/31
  * Requires at least: 6.0
- * Requires PHP: 8.6
+ * Requires PHP: 8.5
  * GitHub Plugin URI: https://github.com/bleedingdeacons/concordance
  * GitHub Branch: main
  * Author: The Bleeding Deacons
