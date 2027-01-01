@@ -24,7 +24,7 @@
     "require-dev": {
         "bleedingdeacons/wp-mocks": "^3.0",
         "pestphp/pest": "^5.2",
-        "php-stubs/wp-cli-stubs": "^2.12",
+        "php-stubs/wp-cli-stubs": "^3.0",
         "phpstan/phpstan": "^2.3",
         "phpunit/phpunit": "^13.0",
         "squizlabs/php_codesniffer": "^4.0",
